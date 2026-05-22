@@ -1,0 +1,18 @@
+{
+  "name": "palm-cat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A web-based iPhone-compatible MediaPipe palm AR dancing cat prototype.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "mediapipe",
+    "hand-tracking",
+    "ar",
+    "iphone",
+    "canvas",
+    "creative-coding"
+  ]
+}

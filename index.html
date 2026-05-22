@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07120d" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Palm Cat</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <video id="camera" playsinline muted autoplay></video>
+      <canvas id="arCanvas"></canvas>
+
+      <div class="scanlines" aria-hidden="true"></div>
+      <div class="phosphor-frame" aria-hidden="true"></div>
+
+      <section id="startPanel" class="panel">
+        <p class="eyebrow">MAGICAL PHOSPHORIC AR</p>
+        <h1>Palm Cat</h1>
+        <p class="instruction">Open your palm to summon the dancing cat.</p>
+        <button id="startButton" class="pixel-button">Start Camera</button>
+        <p class="small-note">Camera access requires HTTPS on iPhone. GitHub Pages works.</p>
+      </section>
+
+      <section id="hud" class="hud hidden">
+        <div class="status-row">
+          <span id="signalDot" class="signal-dot"></span>
+          <span id="statusText">Loading hand tracker...</span>
+        </div>
+        <button id="switchButton" class="mini-button">Switch Camera</button>
+      </section>
+
+      <section id="errorPanel" class="panel hidden">
+        <h2>Camera Error</h2>
+        <p id="errorText"></p>
+        <button id="retryButton" class="pixel-button">Try Again</button>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
